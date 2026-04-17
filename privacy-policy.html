@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Project Clearcoat</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 24px 16px;
+      background: #0D0D0D;
+      color: #E0E0E0;
+      line-height: 1.7;
+    }
+    h1 { color: #C9A96E; font-size: 1.6em; }
+    h2 { color: #C9A96E; font-size: 1.2em; margin-top: 2em; }
+    a { color: #C9A96E; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .updated { color: #888; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <h1>Project Clearcoat — Privacy Policy</h1>
+  <p class="updated">Last updated: April 17, 2026</p>
+
+  <p>Project Clearcoat is a civic transparency app that helps you look up your elected representatives and see how they vote. Your privacy matters — here's exactly what the app does and doesn't do with your data.</p>
+
+  <h2>Information We Collect</h2>
+  <p><strong>We do not collect, store, or share any personal information.</strong></p>
+  <ul>
+    <li><strong>Address / Location:</strong> When you enter an address or use GPS, it is sent directly to a third-party API (5 Calls) to look up your representatives. Your address is not stored on any server we operate and is not logged.</li>
+    <li><strong>GPS coordinates:</strong> If you choose "Use My Current Location," your device's latitude and longitude are used for the same one-time lookup. Location data is not stored or transmitted beyond that single request.</li>
+    <li><strong>No accounts:</strong> The app does not require or support user accounts, logins, or registration.</li>
+    <li><strong>No analytics or tracking:</strong> We do not use any analytics SDKs, advertising frameworks, or tracking pixels.</li>
+  </ul>
+
+  <h2>On-Device Storage</h2>
+  <p>The app caches representative, voting, and funding data on your device (using AsyncStorage) to reduce API calls and improve performance. This data stays on your device and is never transmitted to us. You can clear it at any time by clearing the app's data in your device settings.</p>
+
+  <h2>Third-Party Services</h2>
+  <p>The app fetches public data from the following sources:</p>
+  <ul>
+    <li><strong>5 Calls API</strong> — representative lookup by address or GPS</li>
+    <li><strong>Congress.gov API</strong> (Library of Congress) — federal voting records and bill details</li>
+    <li><strong>House Clerk / Senate.gov</strong> — individual vote positions from official XML records</li>
+    <li><strong>Open States API</strong> (via our caching proxy) — state legislature voting records</li>
+    <li><strong>OpenFEC API</strong> (Federal Election Commission) — campaign finance data</li>
+  </ul>
+  <p>Each of these services has its own privacy policy. Our caching proxy (hosted on Cloudflare Workers) temporarily stores public API responses to improve performance. It does not log IP addresses or any user-identifying information.</p>
+
+  <h2>External Links</h2>
+  <p>The app contains links to external websites (state legislature pages, Congress.gov, FEC.gov, Ko-fi). These sites have their own privacy policies and we are not responsible for their content or practices.</p>
+
+  <h2>Children's Privacy</h2>
+  <p>The app is not directed at children under 13. We do not knowingly collect information from children.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>If we update this policy, the changes will be posted here with a new "Last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or concerns? Reach out at <a href="mailto:projectclearcoat@gmail.com">projectclearcoat@gmail.com</a>.</p>
+</body>
+</html>
